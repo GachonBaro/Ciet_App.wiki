@@ -46,7 +46,7 @@
 ## 📖Read more (click below)  
 ▶️[Demo Web for SETI Test💻](https://setitest.netlify.app/)  
 
-## Demo video (click below) (수정중)
+## 📹Demo video (click below) (수정중)
 
 [![Demo Video](https://img.youtube.com/vi/XyHJxWbhLZM/0.jpg)](https://www.youtube.com/watch?v=XyHJxWbhLZM)
 
@@ -57,8 +57,9 @@
 <br>
 
 ## 🧑🏻‍💻Author
-- Jeongjun Lee: jun971239@gmail.com
 - Hyeonseo Jung: zvcio754@gmail.com
+- Jeongjun Lee: jun971239@gmail.com
+
 <br>
 
 ## License 
