@@ -33,7 +33,7 @@
 
 ## Demo video (click below)
 
-[![Demo Video](https://img.youtube.com/vi/XyHJxWbhLZM/0.jpg)](https://www.youtube.com/watch?v=XyHJxWbhLZM)
+[![Demo Video](https://img.youtube.com/vi/ljJkjAkRSH8/0.jpg)](https://youtu.be/ljJkjAkRSH8)
 
 <br>
 
